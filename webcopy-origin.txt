@@ -1,0 +1,812 @@
+Uri: https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\ajax\libs\webfont\1.6.26\webfont.js
+Content Type: text/javascript
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e08f51082ba67a068caa9e_favicon.png
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e08f51082ba67a068caa9e_favicon-1.png
+Content Type: image/png
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e08f560321cd7c0fcd8d95_webclip.png
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e08f560321cd7c0fcd8d95_webclip-1.png
+Content Type: image/png
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e1bf507c617deda2378983_bg2-p-1080.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e1bf507c617deda2378983_bg2-p-1080.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e1bf507c617deda2378983_bg2-p-1600.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e1bf507c617deda2378983_bg2-p-1600.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e1bf507c617deda2378983_bg2-p-2000.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e1bf507c617deda2378983_bg2-p-2000.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e1bf507c617deda2378983_bg2-p-500.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e1bf507c617deda2378983_bg2-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e1bf507c617deda2378983_bg2-p-800.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e1bf507c617deda2378983_bg2-p-800.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e1bf507c617deda2378983_bg2.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e1bf507c617deda2378983_bg2-1.jpg
+Content Type: image/jpeg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e1bf50a9d859daad4e02e3_bg4-p-1080.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e1bf50a9d859daad4e02e3_bg4-p-1080.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e1bf50a9d859daad4e02e3_bg4-p-1600.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e1bf50a9d859daad4e02e3_bg4-p-1600.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e1bf50a9d859daad4e02e3_bg4-p-2000.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e1bf50a9d859daad4e02e3_bg4-p-2000.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e1bf50a9d859daad4e02e3_bg4-p-500.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e1bf50a9d859daad4e02e3_bg4-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e1bf50a9d859daad4e02e3_bg4-p-800.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e1bf50a9d859daad4e02e3_bg4-p-800.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e1bf50a9d859daad4e02e3_bg4.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e1bf50a9d859daad4e02e3_bg4-1.jpg
+Content Type: image/jpeg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e1bf516d4a407078c0e97a_bg1-p-1080.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e1bf516d4a407078c0e97a_bg1-p-1080.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e1bf516d4a407078c0e97a_bg1-p-1600.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e1bf516d4a407078c0e97a_bg1-p-1600.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e1bf516d4a407078c0e97a_bg1-p-2000.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e1bf516d4a407078c0e97a_bg1-p-2000.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e1bf516d4a407078c0e97a_bg1-p-500.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e1bf516d4a407078c0e97a_bg1-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e1bf516d4a407078c0e97a_bg1-p-800.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e1bf516d4a407078c0e97a_bg1-p-800.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e1bf516d4a407078c0e97a_bg1.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e1bf516d4a407078c0e97a_bg1-1.jpg
+Content Type: image/jpeg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e1bf51703ccd1a9a211a7e_bg3-p-1080.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e1bf51703ccd1a9a211a7e_bg3-p-1080.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e1bf51703ccd1a9a211a7e_bg3-p-1600.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e1bf51703ccd1a9a211a7e_bg3-p-1600.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e1bf51703ccd1a9a211a7e_bg3-p-2000.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e1bf51703ccd1a9a211a7e_bg3-p-2000.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e1bf51703ccd1a9a211a7e_bg3-p-500.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e1bf51703ccd1a9a211a7e_bg3-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e1bf51703ccd1a9a211a7e_bg3-p-800.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e1bf51703ccd1a9a211a7e_bg3-p-800.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e1bf51703ccd1a9a211a7e_bg3.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e1bf51703ccd1a9a211a7e_bg3-1.jpg
+Content Type: image/jpeg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e8293c21860848c2aa4904_p4-p-500.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293c21860848c2aa4904_p4-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e8293c21860848c2aa4904_p4-p-800.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293c21860848c2aa4904_p4-p-800.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e8293c21860848c2aa4904_p4.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293c21860848c2aa4904_p4-1.jpg
+Content Type: image/jpeg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e8293c356dd484a7360b22_p6-p-500.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293c356dd484a7360b22_p6-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e8293c356dd484a7360b22_p6-p-800.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293c356dd484a7360b22_p6-p-800.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e8293c356dd484a7360b22_p6.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293c356dd484a7360b22_p6-1.jpg
+Content Type: image/jpeg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e8293c6fe1568e854579ae_p1-p-1080.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293c6fe1568e854579ae_p1-p-1080.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e8293c6fe1568e854579ae_p1-p-500.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293c6fe1568e854579ae_p1-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e8293c6fe1568e854579ae_p1-p-800.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293c6fe1568e854579ae_p1-p-800.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e8293c6fe1568e854579ae_p1.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293c6fe1568e854579ae_p1-1.jpg
+Content Type: image/jpeg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e8293d0d1eb2382bb2f8cd_p9-p-1080.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293d0d1eb2382bb2f8cd_p9-p-1080.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e8293d0d1eb2382bb2f8cd_p9-p-500.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293d0d1eb2382bb2f8cd_p9-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e8293d0d1eb2382bb2f8cd_p9-p-800.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293d0d1eb2382bb2f8cd_p9-p-800.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e8293d0d1eb2382bb2f8cd_p9.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293d0d1eb2382bb2f8cd_p9-1.jpg
+Content Type: image/jpeg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e8293d2225d0f8fcd09d05_p12-p-500.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293d2225d0f8fcd09d05_p12-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e8293d2225d0f8fcd09d05_p12-p-800.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293d2225d0f8fcd09d05_p12-p-800.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e8293d2225d0f8fcd09d05_p12.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293d2225d0f8fcd09d05_p12-1.jpg
+Content Type: image/jpeg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e8293d258471f6e46549aa_p7-p-1080.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293d258471f6e46549aa_p7-p-1080.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e8293d258471f6e46549aa_p7-p-500.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293d258471f6e46549aa_p7-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e8293d258471f6e46549aa_p7-p-800.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293d258471f6e46549aa_p7-p-800.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e8293d258471f6e46549aa_p7.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293d258471f6e46549aa_p7-1.jpg
+Content Type: image/jpeg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e8293d4535394696d79521_p11-p-500.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293d4535394696d79521_p11-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e8293d4535394696d79521_p11.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293d4535394696d79521_p11-1.jpg
+Content Type: image/jpeg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e8293d476c10c2fdf0e2fc_p10-p-500.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293d476c10c2fdf0e2fc_p10-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e8293d476c10c2fdf0e2fc_p10-p-800.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293d476c10c2fdf0e2fc_p10-p-800.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e8293d476c10c2fdf0e2fc_p10.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293d476c10c2fdf0e2fc_p10-1.jpg
+Content Type: image/jpeg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e8293d6357fb7d954e87b4_p3-p-500.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293d6357fb7d954e87b4_p3-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e8293d6357fb7d954e87b4_p3-p-800.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293d6357fb7d954e87b4_p3-p-800.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e8293d6357fb7d954e87b4_p3.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293d6357fb7d954e87b4_p3-1.jpg
+Content Type: image/jpeg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e8293d8cac0b57abdcfa28_p8-p-500.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293d8cac0b57abdcfa28_p8-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e8293d8cac0b57abdcfa28_p8-p-800.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293d8cac0b57abdcfa28_p8-p-800.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e8293d8cac0b57abdcfa28_p8.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293d8cac0b57abdcfa28_p8-1.jpg
+Content Type: image/jpeg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e8293db610ee79dbfc78a0_p2-p-500.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293db610ee79dbfc78a0_p2-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e8293db610ee79dbfc78a0_p2-p-800.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293db610ee79dbfc78a0_p2-p-800.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e8293db610ee79dbfc78a0_p2.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293db610ee79dbfc78a0_p2-1.jpg
+Content Type: image/jpeg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e8293dd826592b7b9e2744_p5-p-1080.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293dd826592b7b9e2744_p5-p-1080.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e8293dd826592b7b9e2744_p5-p-500.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293dd826592b7b9e2744_p5-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e8293dd826592b7b9e2744_p5-p-800.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293dd826592b7b9e2744_p5-p-800.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65e8293dd826592b7b9e2744_p5.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293dd826592b7b9e2744_p5-1.jpg
+Content Type: image/jpeg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65fc3dd723a3083dbb80592f_s1-p-500.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65fc3dd723a3083dbb80592f_s1-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65fc3dd723a3083dbb80592f_s1.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65fc3dd723a3083dbb80592f_s1-1.jpg
+Content Type: image/jpeg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65fc3dd77790e8451b5b34f4_s2-p-500.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65fc3dd77790e8451b5b34f4_s2-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65fc3dd77790e8451b5b34f4_s2.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65fc3dd77790e8451b5b34f4_s2-1.jpg
+Content Type: image/jpeg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65fd4bfef04ba59536edf82e_i1.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65fd4bfef04ba59536edf82e_i1-1.jpg
+Content Type: image/jpeg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65fd51cb088caa74fe473349_i4.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65fd51cb088caa74fe473349_i4-1.jpg
+Content Type: image/jpeg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65fd51cb304f5f5fd3a3378b_i3.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65fd51cb304f5f5fd3a3378b_i3-1.jpg
+Content Type: image/jpeg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/65fd51cc9b709a3378e61fde_i2.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65fd51cc9b709a3378e61fde_i2-1.jpg
+Content Type: image/jpeg
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/css/locus-template.webflow.1e6fe6ddd.css
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\css\locus-template.webflow.1e6fe6ddd.css
+Content Type: text/css
+
+Uri: https://assets-global.website-files.com/65e045d94739e929030d1858/js/webflow.3fe4804d2.js
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\js\webflow.3fe4804d2.js
+Content Type: text/javascript
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1858/65e08f51082ba67a068caa9e_favicon.png
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e08f51082ba67a068caa9e_favicon.png
+Content Type: image/png
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1858/65e08f560321cd7c0fcd8d95_webclip.png
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e08f560321cd7c0fcd8d95_webclip.png
+Content Type: image/png
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1858/65e1bf507c617deda2378983_bg2.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e1bf507c617deda2378983_bg2.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1858/65e1bf50a9d859daad4e02e3_bg4.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e1bf50a9d859daad4e02e3_bg4.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1858/65e1bf516d4a407078c0e97a_bg1.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e1bf516d4a407078c0e97a_bg1.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1858/65e1bf51703ccd1a9a211a7e_bg3.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e1bf51703ccd1a9a211a7e_bg3.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1858/65e1c1c3020d3594cfbea8a6_about.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e1c1c3020d3594cfbea8a6_about.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1858/65e8293c21860848c2aa4904_p4.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293c21860848c2aa4904_p4.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1858/65e8293c356dd484a7360b22_p6.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293c356dd484a7360b22_p6.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1858/65e8293c6fe1568e854579ae_p1.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293c6fe1568e854579ae_p1.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1858/65e8293d0d1eb2382bb2f8cd_p9.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293d0d1eb2382bb2f8cd_p9.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1858/65e8293d2225d0f8fcd09d05_p12.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293d2225d0f8fcd09d05_p12.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1858/65e8293d258471f6e46549aa_p7.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293d258471f6e46549aa_p7.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1858/65e8293d4535394696d79521_p11.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293d4535394696d79521_p11.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1858/65e8293d476c10c2fdf0e2fc_p10.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293d476c10c2fdf0e2fc_p10.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1858/65e8293d6357fb7d954e87b4_p3.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293d6357fb7d954e87b4_p3.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1858/65e8293d8cac0b57abdcfa28_p8.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293d8cac0b57abdcfa28_p8.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1858/65e8293db610ee79dbfc78a0_p2.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293db610ee79dbfc78a0_p2.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1858/65e8293dd826592b7b9e2744_p5.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65e8293dd826592b7b9e2744_p5.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1858/65fc3dd723a3083dbb80592f_s1.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65fc3dd723a3083dbb80592f_s1.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1858/65fc3dd77790e8451b5b34f4_s2.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65fc3dd77790e8451b5b34f4_s2.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1858/65fd4bfef04ba59536edf82e_i1.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65fd4bfef04ba59536edf82e_i1.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1858/65fd51cb088caa74fe473349_i4.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65fd51cb088caa74fe473349_i4.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1858/65fd51cb304f5f5fd3a3378b_i3.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65fd51cb304f5f5fd3a3378b_i3.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1858/65fd51cc9b709a3378e61fde_i2.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1858\65fd51cc9b709a3378e61fde_i2.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/660182a57e8fc47574f682f1_an4.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\660182a57e8fc47574f682f1_an4.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/660182a593a27028c5d807b4_an5.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\660182a593a27028c5d807b4_an5.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/660182a5c5ce5e529efe84a1_an7.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\660182a5c5ce5e529efe84a1_an7.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/660182a657fcbcfc3c2cb7dd_an3.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\660182a657fcbcfc3c2cb7dd_an3.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/660182a6596922524ab8ce26_an2.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\660182a6596922524ab8ce26_an2.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/660182a6bbccea47f44bc191_an6.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\660182a6bbccea47f44bc191_an6.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/660182a6d8fc0dd4eeaae774_an1.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\660182a6d8fc0dd4eeaae774_an1.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/660182cc359f3b48a97e3281_an-th%402x-p-500.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\660182cc359f3b48a97e3281_an-th@2x-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/660182cc359f3b48a97e3281_an-th%402x.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\660182cc359f3b48a97e3281_an-th@2x.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/66018a58cd20c4ed51678c75_g1-bg-p-1080.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\66018a58cd20c4ed51678c75_g1-bg-p-1080.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/66018a58cd20c4ed51678c75_g1-bg-p-1600.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\66018a58cd20c4ed51678c75_g1-bg-p-1600.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/66018a58cd20c4ed51678c75_g1-bg-p-2000.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\66018a58cd20c4ed51678c75_g1-bg-p-2000.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/66018a58cd20c4ed51678c75_g1-bg-p-500.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\66018a58cd20c4ed51678c75_g1-bg-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/66018a58cd20c4ed51678c75_g1-bg-p-800.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\66018a58cd20c4ed51678c75_g1-bg-p-800.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/66018a58cd20c4ed51678c75_g1-bg.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\66018a58cd20c4ed51678c75_g1-bg.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602cf7894fbc6707d732747_au-th%402x-p-500.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602cf7894fbc6707d732747_au-th@2x-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602cf7894fbc6707d732747_au-th%402x.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602cf7894fbc6707d732747_au-th@2x.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602cf83234c929015222738_au6.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602cf83234c929015222738_au6.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602cf838c23f2e69c125eb8_au2.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602cf838c23f2e69c125eb8_au2.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602cf83b3dd38ac1a48f332_au4.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602cf83b3dd38ac1a48f332_au4.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602cf83ddced655c3b08f14_au1.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602cf83ddced655c3b08f14_au1.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602cf83e614ea7a0a049977_au3.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602cf83e614ea7a0a049977_au3.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602cf83f8f275aa711f7d2e_au5.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602cf83f8f275aa711f7d2e_au5.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602cfc62d6f2b94214ccdbf_eg-th%402x-p-500.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602cfc62d6f2b94214ccdbf_eg-th@2x-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602cfc62d6f2b94214ccdbf_eg-th%402x.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602cfc62d6f2b94214ccdbf_eg-th@2x.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602cfcc141e54ad1c449389_eg1.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602cfcc141e54ad1c449389_eg1.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602cfcc2c79e0f8d03e89b0_eg2.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602cfcc2c79e0f8d03e89b0_eg2.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602cfcc7db069155bd720ae_eg3.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602cfcc7db069155bd720ae_eg3.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602cfcc91164dd159b3b652_eg5.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602cfcc91164dd159b3b652_eg5.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602cfccce10f5d29343885d_eg6.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602cfccce10f5d29343885d_eg6.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602cfcccfcd118fecb916ac_eg7.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602cfcccfcd118fecb916ac_eg7.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602cfcceda5c06c8652d43c_eg4.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602cfcceda5c06c8652d43c_eg4.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602cfec5a0015a9d41ecb09_sc-th%402x-p-500.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602cfec5a0015a9d41ecb09_sc-th@2x-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602cfec5a0015a9d41ecb09_sc-th%402x.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602cfec5a0015a9d41ecb09_sc-th@2x.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602cff21c520669e7fc15ce_sc3.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602cff21c520669e7fc15ce_sc3.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602cff22d6f2b94214cf51c_sc5.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602cff22d6f2b94214cf51c_sc5.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602cff241eece73f07bc870_sc8.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602cff241eece73f07bc870_sc8.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602cff2a3a21242b8779d50_sc7.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602cff2a3a21242b8779d50_sc7.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602cff2a4233b175b58cf2e_sc4.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602cff2a4233b175b58cf2e_sc4.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602cff2a4f9387e016c1ce6_sc1.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602cff2a4f9387e016c1ce6_sc1.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602cff2dd951b0d699d654d_sc6.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602cff2dd951b0d699d654d_sc6.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602cff2f8f275aa711ff361_sc2.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602cff2f8f275aa711ff361_sc2.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d04ef8f275aa712035bf_aa-th%402x-p-500.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d04ef8f275aa712035bf_aa-th@2x-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d04ef8f275aa712035bf_aa-th%402x.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d04ef8f275aa712035bf_aa-th@2x.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d05241eece73f07c225d_aa4.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d05241eece73f07c225d_aa4.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d0530fa6ae8c9d64bc32_aa5.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d0530fa6ae8c9d64bc32_aa5.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d0532d53e1d89e507f64_aa2.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d0532d53e1d89e507f64_aa2.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d0534a9c60b1c52e0364_aa1.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d0534a9c60b1c52e0364_aa1.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d0536935273d283f7343_aa6.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d0536935273d283f7343_aa6.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d05391164dd159b45472_aa3.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d05391164dd159b45472_aa3.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d053ec14a74e371bc02f_aa7.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d053ec14a74e371bc02f_aa7.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d06cb37d20dc9211cc65_br-th%402x-p-500.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d06cb37d20dc9211cc65_br-th@2x-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d06cb37d20dc9211cc65_br-th%402x.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d06cb37d20dc9211cc65_br-th@2x.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d070234c92901522fa5e_br2.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d070234c92901522fa5e_br2.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d0708c23f2e69c134484_br7.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d0708c23f2e69c134484_br7.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d071141e54ad1c455b28_br4.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d071141e54ad1c455b28_br4.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d0711685137e77df4151_br5.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d0711685137e77df4151_br5.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d07155abbaa20b657002_br3.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d07155abbaa20b657002_br3.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d071e96c90cf1dee51e3_br1.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d071e96c90cf1dee51e3_br1.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d0734a9c60b1c52e1b08_br6.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d0734a9c60b1c52e1b08_br6.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d31ddea22200215fa139_g2-bg-p-1080.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d31ddea22200215fa139_g2-bg-p-1080.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d31ddea22200215fa139_g2-bg-p-1600.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d31ddea22200215fa139_g2-bg-p-1600.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d31ddea22200215fa139_g2-bg-p-2000.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d31ddea22200215fa139_g2-bg-p-2000.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d31ddea22200215fa139_g2-bg-p-2600.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d31ddea22200215fa139_g2-bg-p-2600.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d31ddea22200215fa139_g2-bg-p-500.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d31ddea22200215fa139_g2-bg-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d31ddea22200215fa139_g2-bg-p-800.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d31ddea22200215fa139_g2-bg-p-800.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d31ddea22200215fa139_g2-bg.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d31ddea22200215fa139_g2-bg.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d3569cc2a26c261f65fa_g3-bg-p-1080.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d3569cc2a26c261f65fa_g3-bg-p-1080.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d3569cc2a26c261f65fa_g3-bg-p-1600.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d3569cc2a26c261f65fa_g3-bg-p-1600.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d3569cc2a26c261f65fa_g3-bg-p-2000.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d3569cc2a26c261f65fa_g3-bg-p-2000.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d3569cc2a26c261f65fa_g3-bg-p-500.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d3569cc2a26c261f65fa_g3-bg-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d3569cc2a26c261f65fa_g3-bg-p-800.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d3569cc2a26c261f65fa_g3-bg-p-800.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d3569cc2a26c261f65fa_g3-bg.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d3569cc2a26c261f65fa_g3-bg.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d3677cfb2186a9bb2b3c_g4-bg-p-1080.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d3677cfb2186a9bb2b3c_g4-bg-p-1080.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d3677cfb2186a9bb2b3c_g4-bg-p-1600.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d3677cfb2186a9bb2b3c_g4-bg-p-1600.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d3677cfb2186a9bb2b3c_g4-bg-p-2000.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d3677cfb2186a9bb2b3c_g4-bg-p-2000.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d3677cfb2186a9bb2b3c_g4-bg-p-500.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d3677cfb2186a9bb2b3c_g4-bg-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d3677cfb2186a9bb2b3c_g4-bg-p-800.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d3677cfb2186a9bb2b3c_g4-bg-p-800.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d3677cfb2186a9bb2b3c_g4-bg.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d3677cfb2186a9bb2b3c_g4-bg.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d3777235ff0a565495cc_g5-bg-p-1080.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d3777235ff0a565495cc_g5-bg-p-1080.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d3777235ff0a565495cc_g5-bg-p-1600.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d3777235ff0a565495cc_g5-bg-p-1600.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d3777235ff0a565495cc_g5-bg-p-2000.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d3777235ff0a565495cc_g5-bg-p-2000.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d3777235ff0a565495cc_g5-bg-p-500.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d3777235ff0a565495cc_g5-bg-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d3777235ff0a565495cc_g5-bg-p-800.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d3777235ff0a565495cc_g5-bg-p-800.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d3777235ff0a565495cc_g5-bg.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d3777235ff0a565495cc_g5-bg.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d382721ee32c45edaa6d_g6-bg-p-1080.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d382721ee32c45edaa6d_g6-bg-p-1080.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d382721ee32c45edaa6d_g6-bg-p-1600.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d382721ee32c45edaa6d_g6-bg-p-1600.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d382721ee32c45edaa6d_g6-bg-p-2000.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d382721ee32c45edaa6d_g6-bg-p-2000.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d382721ee32c45edaa6d_g6-bg-p-500.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d382721ee32c45edaa6d_g6-bg-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d382721ee32c45edaa6d_g6-bg-p-800.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d382721ee32c45edaa6d_g6-bg-p-800.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/65e045d94739e929030d1866/6602d382721ee32c45edaa6d_g6-bg.jpg
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\65e045d94739e929030d1866\6602d382721ee32c45edaa6d_g6-bg.jpg
+Content Type: image/jpeg
+
+Uri: https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=65e045d94739e929030d1858
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\js\jquery-3.5.1.min.dc5e7f18c8.js
+Content Type: application/javascript
+
+Uri: https://locus-template.webflow.io/
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\index.htm
+Content Type: text/html
+
+Uri: https://locus-template.webflow.io/404
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\404.html
+Content Type: text/html
+
+Uri: https://locus-template.webflow.io/post/anatolia
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\post\anatolia.html
+Content Type: text/html
+
+Uri: https://locus-template.webflow.io/post/antarctica
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\post\antarctica.html
+Content Type: text/html
+
+Uri: https://locus-template.webflow.io/post/australia
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\post\australia.html
+Content Type: text/html
+
+Uri: https://locus-template.webflow.io/post/brazil
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\post\brazil.html
+Content Type: text/html
+
+Uri: https://locus-template.webflow.io/post/egypt
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\post\egypt.html
+Content Type: text/html
+
+Uri: https://locus-template.webflow.io/post/scandinavia
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\post\scandinavia.html
+Content Type: text/html
+
+Uri: https://locus-template.webflow.io/template/licensing
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\template\licensing.html
+Content Type: text/html
+
+Uri: https://locus-template.webflow.io/template/style-guide
+File Name: d:\Downloaded Web Sites\locus-template.webflow.io\template\style-guide.html
+Content Type: text/html
+
